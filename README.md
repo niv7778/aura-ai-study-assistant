@@ -29,3 +29,4 @@ AURA is an autonomous AI-powered learning assistant designed to personalize and 
 ### 🎯 Objective
 
 To build a proactive AI learning companion that adapts to individual learning progress, improves revision strategies, and helps students study more effectively.
+Prototype : https://drive.google.com/file/d/1N-U0sxjxz5lPsAdEj054CS459pql-8JH/view?usp=sharing
