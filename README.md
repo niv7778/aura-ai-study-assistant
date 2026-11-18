@@ -1,32 +1,36 @@
-## 🤖 AURA — AI-Powered Multi-Agent Study Assistant
+## 🤖 AURA — Autonomous Unified Reasoning Assistant
 
-AURA is an autonomous AI-powered learning assistant designed to personalize and optimize students' study journeys. It combines multi-agent coordination, adaptive study planning, intelligent revision, and semantic resource retrieval to provide a proactive learning experience.
+AURA is an autonomous AI-powered study assistant designed to act as a personal learning coach. It goes beyond traditional AI chatbots by coordinating specialized agents to continuously plan, monitor, and optimize a student's learning journey.
 
 ### ✨ Key Features
 
-- **Multi-Agent Architecture:** Coordinates specialized agents for study planning, revision, resource discovery, and task execution.
-- **Adaptive Learning Dashboard:** Tracks mastery scores, subject-wise progress, completed concepts, study streaks, and topics requiring attention.
-- **Personalized Learning Paths:** Dynamically organizes topics based on learning progress and mastery levels.
-- **Intelligent Revision:** Uses spaced repetition and forgetting-curve concepts to schedule revision sessions and quizzes.
-- **Semantic Resource Retrieval:** Retrieves relevant content from indexed learning materials using embeddings and vector similarity search.
-- **AI Study Coach:** Provides personalized explanations and learning assistance while maintaining session context.
-- **Agent Monitoring:** Visualizes agent coordination, task execution, recommendations, and learning activity.
+- **Multi-Agent Architecture:** Four specialized AI agents work together under a central orchestrator.
+- **Coordinator Agent:** Manages task distribution, context sharing, and coordination between agents.
+- **Daily Planner:** Dynamically adapts learning paths based on student performance and learning progress.
+- **Recall Engine:** Applies the Ebbinghaus Forgetting Curve concept to track memory decay and schedule timely revisions.
+- **Resource Hunter:** Uses semantic search to retrieve relevant learning materials from indexed documents.
+- **Personalized Dashboard:** Displays study streaks, mastery scores, topic progress, exam countdowns, and AI-generated insights.
+- **Autonomous Learning Updates:** Coordinates agent activities to update study plans, revision schedules, and learning recommendations.
 
-### 🧠 AI & Retrieval
+### 🧠 AI & System Architecture
 
-- Multi-agent orchestration
+- Multi-Agent Orchestration
+- Large Language Model (LLM) API Integration
 - Retrieval-Augmented Generation (RAG)
-- OpenAI `text-embedding-3-small`
-- FAISS vector similarity search
-- 1536-dimensional document embeddings
+- Vector Embeddings and Similarity Search
+- Vector Database
+- Event-Driven Agent Coordination
 
 ### 🛠️ Tech Stack
 
 **Frontend:** HTML · CSS · JavaScript  
-**AI & Retrieval:** OpenAI Embeddings · RAG · FAISS  
-**Architecture:** Multi-Agent System
+**AI Integration:** LLM API  
+**Knowledge Retrieval:** RAG · Vector Embeddings · Vector Database  
+**Architecture:** Multi-Agent System · Central Orchestrator
 
 ### 🎯 Objective
 
-To build a proactive AI learning companion that adapts to individual learning progress, improves revision strategies, and helps students study more effectively.
+To build an autonomous learning companion that proactively manages study planning, tracks learning progress, improves knowledge retention, and delivers personalized academic recommendations.
+
+### 🎥 Prototype 
 Prototype : https://drive.google.com/file/d/1N-U0sxjxz5lPsAdEj054CS459pql-8JH/view?usp=sharing
