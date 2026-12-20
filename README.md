@@ -57,5 +57,4 @@ AURA is a prototype of an intelligent learning assistant designed to act like a 
 
 To explore how an AI learning companion can proactively organize study activities, support knowledge retention, surface useful resources, and provide personalized academic guidance.
 
----
-<p align="center">Built to explore more personalized and intelligent learning experiences ✨</p>
+
