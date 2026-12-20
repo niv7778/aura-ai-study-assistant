@@ -26,4 +26,4 @@ This directory contains the visual assets used to document the AURA study-assist
 
 ---
 
-**Note:** These assets are referenced from GitHub-hosted image attachments. If you later add the image files directly to this folder, update the links to relative paths (for example, `01-dashboard-overview.png`) so the repository stores and serves them locally.
+
