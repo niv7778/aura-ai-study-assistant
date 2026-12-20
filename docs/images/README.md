@@ -1,28 +1,29 @@
-<img width="1920" height="1080" alt="07-learning-activity" src="https://github.com/user-attachments/assets/ad31964a-f049-4536-a116-a5c3eb4535c5" />
-<img width="1920" height="1080" alt="08-dashboard-summary" src="https://github.com/user-attachments/assets/4da574f1-7776-41eb-a43b-23976f6e61fa" /><img width="1920" height="1080" alt="06-resource-discovery" src="https://github.com/user-attachments/assets/5c48ceaf-9239-4d0d-86c6-97599d7c9a6b" />
-<img width="1920" height="1080" alt="05-study-planner" src="https://github.com/user-attachments/assets/b3cfd6a8-230d-4096-b7de-1bb988b0f8be" />
-<img width="1920" height="1080" alt="04-study-session-progress" src="https://github.com/user-attachments/assets/a0002ef8-cea0-4ab3-90b1-c2986c13d735" />
-<img width="1920" height="1080" alt="03-learning-workflow" src="https://github.com/user-attachments/assets/b57f1c27-8eac-4849-a750-5f252bc40c49" />
-<img width="1920" height="1080" alt="02-progress-analytics" src="https://github.com/user-attachments/assets/c8cac2c9-a89f-4c49-bcdb-c1e906dd34cf" />
-<img width="1920" height="1080" alt="01-dashboard-overview" src="https://github.com/user-attachments/assets/bb6d5921-6d66-45ba-b549-12631c35c7a5" />
-[README-snippet.md](https://github.com/user-attachments/files/36607215/README-snippet.md)
-<img width="1800" height="1000" alt="aura-learning-workflow" src="https://github.com/user-attachments/assets/35b17a15-e38a-48c3-9561-836ecfebd9e8" />
-`## 🖥️ Prototype Screenshots
+# AURA — Visual Assets
 
-| Dashboard | Progress Analytics |
-|---|---|
-| ![AURA Dashboard](docs/images/01-dashboard-overview.png) | ![Progress Analytics](docs/images/02-progress-analytics.png) |
+This directory contains the visual assets used to document the AURA study-assistant prototype.
 
-| Learning Workflow | Study Session |
+## Prototype Screenshots
+
+| Dashboard Overview | Progress Analytics |
 |---|---|
-| ![Learning Workflow](docs/images/03-learning-workflow.png) | ![Study Session](docs/images/04-study-session-progress.png) |
+| ![AURA dashboard overview](https://github.com/user-attachments/assets/bb6d5921-6d66-45ba-b549-12631c35c7a5) | ![AURA progress analytics](https://github.com/user-attachments/assets/c8cac2c9-a89f-4c49-bcdb-c1e906dd34cf) |
+
+| Learning Workflow | Study Session Progress |
+|---|---|
+| ![AURA learning workflow screen](https://github.com/user-attachments/assets/b57f1c27-8eac-4849-a750-5f252bc40c49) | ![AURA study session progress screen](https://github.com/user-attachments/assets/a0002ef8-cea0-4ab3-90b1-c2986c13d735) |
 
 | Study Planner | Resource Discovery |
 |---|---|
-| ![Study Planner](docs/images/05-study-planner.png) | ![Resource Discovery](docs/images/06-resource-discovery.png) |
+| ![AURA study planner](https://github.com/user-attachments/assets/b3cfd6a8-230d-4096-b7de-1bb988b0f8be) | ![AURA resource discovery](https://github.com/user-attachments/assets/5c48ceaf-9239-4d0d-86c6-97599d7c9a6b) |
 
-## 🔄 AURA Learning Workflow
+| Learning Activity | Dashboard Summary |
+|---|---|
+| ![AURA learning activity](https://github.com/user-attachments/assets/ad31964a-f049-4536-a116-a5c3eb4535c5) | ![AURA dashboard summary](https://github.com/user-attachments/assets/4da574f1-7776-41eb-a43b-23976f6e61fa) |
 
-![AURA Learning Workflow](docs/images/aura-learning-workflow.png)
+## System Workflow Diagram
 
+![AURA learning workflow diagram](https://github.com/user-attachments/assets/35b17a15-e38a-48c3-9561-836ecfebd9e8)
 
+---
+
+**Note:** These assets are referenced from GitHub-hosted image attachments. If you later add the image files directly to this folder, update the links to relative paths (for example, `01-dashboard-overview.png`) so the repository stores and serves them locally.
