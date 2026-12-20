@@ -57,16 +57,5 @@ AURA is a prototype of an intelligent learning assistant designed to act like a 
 
 To explore how an AI learning companion can proactively organize study activities, support knowledge retention, surface useful resources, and provide personalized academic guidance.
 
-## 🚧 Project Status
-
-**Prototype / ongoing project.** The repository documents the concept, architecture, and prototype. More implementation documentation, screenshots, and setup instructions can be added as the project evolves.
-
-## 👩‍💻 Author
-
-**Nivetha A** — B.Tech Information Technology student, Sri Krishna College of Technology
-
-- GitHub: [@niv7778](https://github.com/niv7778)
-- LinkedIn: [Nivetha](https://www.linkedin.com/in/nivetha-anand19/)
-
 ---
 <p align="center">Built to explore more personalized and intelligent learning experiences ✨</p>
